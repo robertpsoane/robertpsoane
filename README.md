@@ -16,7 +16,7 @@
 ## 🏆 Featured Project
 
 ### [Ducker](https://github.com/robertpsoane/ducker)
-> **A Docker management CLI written in Python—aimed at making container workflows faster and friendlier for developers.**  
+> **A Docker management CLI written in Rust—aimed at making container workflows faster and friendlier for developers.**  
 > _Check it out and see how it can turbocharge your dev environment!_
 
 ---
